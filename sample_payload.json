@@ -1,0 +1,20 @@
+{
+  "position": [
+    {
+      "contract": "INOXWIND-24FEB26",
+      "exchange": "NFO",
+      "product": "FUTURE",
+      "qty": 17875,
+      "strikePrice": 0,
+      "tradeType": "SELL"
+    },
+    {
+      "contract": "IREDA-24FEB26",
+      "exchange": "NFO",
+      "product": "FUTURE",
+      "qty": 34500,
+      "strikePrice": 0,
+      "tradeType": "SELL"
+    }
+  ]
+}
