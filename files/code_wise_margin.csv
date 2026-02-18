@@ -1,0 +1,3 @@
+ClientCode,Error,Msg
+HPC107,API Error,"{""code"":""400"",""description"":""Position Params Incorrect. check strike, symbol, expiry and option type.""}"
+HPC107_2,API Error,"{""code"":""400"",""description"":""Position Params Incorrect. check strike, symbol, expiry and option type.""}"

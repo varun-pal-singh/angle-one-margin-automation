@@ -1,0 +1,12 @@
+{
+    "HPC107": {
+        "error": "API Error",
+        "status_code": 400,
+        "msg": "{\"code\":\"400\",\"description\":\"Position Params Incorrect. check strike, symbol, expiry and option type.\"}"
+    },
+    "HPC107_2": {
+        "error": "API Error",
+        "status_code": 400,
+        "msg": "{\"code\":\"400\",\"description\":\"Position Params Incorrect. check strike, symbol, expiry and option type.\"}"
+    }
+}

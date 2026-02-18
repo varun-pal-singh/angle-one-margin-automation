@@ -43,6 +43,10 @@ def csv_to_json():
             
             # 3. Contract
             symbol = row[5]
+            if (symbol == "360ONE"):
+                continue
+            elif (symbol == "SENSEX" or symbol == "BANKEX"):
+                exchange = "BFO"
             expiry_raw = row[6]
             expiry_fmt = parse_expiry(expiry_raw)
             contract = f"{symbol}-{expiry_fmt}"
@@ -53,7 +57,7 @@ def csv_to_json():
             trade_type = "BUY" if raw_qty > 0 else "SELL"
             
             # 5. Strike Price
-            strike_price = int(row[8])
+            strike_price = float(row[8])
             
             # Basic Item Structure
             item = {

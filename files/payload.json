@@ -1,0 +1,3353 @@
+{
+    "position": [
+        {
+            "contract": "SAMMAANCAP-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4300,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "AMBUJACEM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3150,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "AXISBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 15625,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BHARTIARTL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BIOCON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 15000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2625,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "CDSL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1900,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "COFORGE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 9375,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 100,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "DLF-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6600,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "GODREJPROP-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2750,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "HINDZINC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6125,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "HUDCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 36075,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "INDIANB-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "IREDA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 34500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "JIOFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 37600,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "JSWENERGY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 20000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "JSWSTEEL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 16875,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "LTIM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "MARUTI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 500,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MAXHEALTH-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 8400,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 200,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "NMDC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 60750,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "OBEROIRLTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 13300,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "POWERINDIA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 50,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "SBIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3750,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "SHRIRAMFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 9075,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "TATAPOWER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 14500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "TATASTEEL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 27500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "WIPRO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 27000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "BLUESTARCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 325,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "KEI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 175,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "PNB-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 8000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 60000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ADANIGREEN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 600,
+            "strikePrice": 1000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ALKEM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 125,
+            "strikePrice": 6000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "AMBUJACEM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 2100,
+            "strikePrice": 550.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "AUBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 2000,
+            "strikePrice": 1000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BAJAJFINSV-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 500,
+            "strikePrice": 2100.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BRITANNIA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 125,
+            "strikePrice": 6000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 375,
+            "strikePrice": 3200.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "CDSL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 950,
+            "strikePrice": 1400.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "HAVELLS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1000,
+            "strikePrice": 1400.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "INDUSTOWER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3400,
+            "strikePrice": 470.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "IOC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 9750,
+            "strikePrice": 145.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "KEI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 175,
+            "strikePrice": 4000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "LUPIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 850,
+            "strikePrice": 2300.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PIDILITIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 500,
+            "strikePrice": 1500.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PRESTIGE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 900,
+            "strikePrice": 1440.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "EICHERMOT-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 100,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "POLYCAB-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 125,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "IDEA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1143600,
+            "strikePrice": 10.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "IDEA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1143600,
+            "strikePrice": 11.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "IDEA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 285900,
+            "strikePrice": 11.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "ABB-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 125,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "AMBUJACEM-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 9450,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "APOLLOHOSP-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 875,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ASHOKLEY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 5000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BHARATFORG-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "CAMS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "CANBK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "CDSL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 5700,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "CIPLA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 375,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "CONCOR-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 5000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "FORTIS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3100,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "FORTIS-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 775,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "GAIL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 12600,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "GODREJPROP-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 825,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "HAL-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 150,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "HDFCBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "IDFCFIRSTB-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 9275,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "INDHOTEL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 8000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "INFY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 800,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "IOC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4875,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "IREDA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 17250,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "IRFC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4250,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "JIOFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2350,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "KFINTECH-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 500,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "LTIM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 300,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "M&M-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 200,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MANKIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 225,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MARUTI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 100,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MAXHEALTH-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 525,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 200,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MCX-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1875,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MCX-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 625,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MOTHERSON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 12300,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "NBCC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6500,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "NMDC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "PAGEIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 15,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "PIDILITIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 34000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "RELIANCE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 8500,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "RVNL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 15250,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "SBIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "SONACOMS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2450,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "TATAELXSI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 100,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "TATATECH-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 800,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "TCS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 350,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "TECHM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1200,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ULTRACEMCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 50,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "APOLLOHOSP-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 125,
+            "strikePrice": 7100.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "APOLLOHOSP-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 125,
+            "strikePrice": 7150.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "ASHOKLEY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5000,
+            "strikePrice": 207.5,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 375,
+            "strikePrice": 2700.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 375,
+            "strikePrice": 2750.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 750,
+            "strikePrice": 2800.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 375,
+            "strikePrice": 3000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "FORTIS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 775,
+            "strikePrice": 900.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "FORTIS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 775,
+            "strikePrice": 920.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "FORTIS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 775,
+            "strikePrice": 960.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "IEX-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3750,
+            "strikePrice": 125.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "IOC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 4875,
+            "strikePrice": 175.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "KFINTECH-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 500,
+            "strikePrice": 1040.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 200,
+            "strikePrice": 2600.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MCX-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 625,
+            "strikePrice": 2560.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PIDILITIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 2000,
+            "strikePrice": 1560.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "RVNL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1525,
+            "strikePrice": 300.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "RVNL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 7625,
+            "strikePrice": 320.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "RVNL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1525,
+            "strikePrice": 340.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BDL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 350,
+            "strikePrice": 1400.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BOSCHLTD-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 25,
+            "strikePrice": 35000.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "CAMS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1500,
+            "strikePrice": 700.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "COFORGE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 375,
+            "strikePrice": 1640.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "GAIL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3150,
+            "strikePrice": 155.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "HDFCBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 2200,
+            "strikePrice": 920.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "PIDILITIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 4000,
+            "strikePrice": 1450.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "RELIANCE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 10000,
+            "strikePrice": 1400.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "SBICARD-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 800,
+            "strikePrice": 770.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "TCS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 175,
+            "strikePrice": 3260.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "WIPRO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 6000,
+            "strikePrice": 229.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "NIFTY-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 450,
+            "strikePrice": 26000.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "NIFTY-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 900,
+            "strikePrice": 26000.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "NIFTY-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 900,
+            "strikePrice": 26000.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "AMBER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 200,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "CIPLA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 7875,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "DRREDDY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6250,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ICICIBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 12600,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "INDUSINDBK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1400,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "IREDA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3450,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "JIOFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 14100,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "KFINTECH-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 29000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "KOTAKBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 24000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "LT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3850,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "PERSISTENT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1900,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "PPLPHARMA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 18375,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "RELIANCE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 14500,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "RVNL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 64050,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "SBIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 8250,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ZYDUSLIFE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 12600,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "HINDALCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 700,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "HINDZINC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1225,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "INFY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 800,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "IOC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 9750,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "LT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 175,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "RELIANCE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1500,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 700,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "DLF-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 16500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "HDFCBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 8250,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "HUDCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 285825,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "INOXWIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 21450,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "LODHA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 13500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "NMDC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 263250,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "SWIGGY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 13000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "VEDL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4600,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "WAAREEENER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1400,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "FINNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 120,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MIDCPNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 240,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "NIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 130,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 100,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "ETERNAL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2425,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "HUDCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2775,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ICICIBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 700,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "INDIANB-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "INDIGO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 300,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "LUPIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 850,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "NMDC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 13500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "SOLARINDS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 100,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "SUZLON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 9025,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "SWIGGY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3900,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "UPL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2710,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "AUROPHARMA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1650,
+            "strikePrice": 1100.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "RBLBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 12700,
+            "strikePrice": 290.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "RBLBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 12700,
+            "strikePrice": 320.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ADANIGREEN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 7800,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "AMBUJACEM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 24150,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "BANKBARODA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 73125,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "BHARTIARTL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 7125,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3375,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "CANBK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 54000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "CDSL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2375,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "COFORGE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 18750,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1250,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "GODREJPROP-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 13750,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "HUDCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 22200,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "INDIANB-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 8000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "IREDA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 34500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "IRFC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 42500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "JIOFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 18800,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "JSWENERGY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 39000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "LODHA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 900,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "LTIM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6400,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "NBCC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 58500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "OBEROIRLTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3850,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "RECLTD-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 7000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "SHRIRAMFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 20625,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "SWIGGY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 13000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "TATAPOWER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 14500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "TATASTEEL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 82500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "TRENT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "UNIONBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 22125,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "WAAREEENER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 7350,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "WIPRO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 39000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "ABCAPITAL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 15500,
+            "strikePrice": 355.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ANGELONE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1500,
+            "strikePrice": 2700.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BDL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3150,
+            "strikePrice": 1300.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BHEL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 26250,
+            "strikePrice": 270.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3750,
+            "strikePrice": 2900.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "CANBK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 67500,
+            "strikePrice": 155.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "CGPOWER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 8500,
+            "strikePrice": 700.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "CHOLAFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 6250,
+            "strikePrice": 1780.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "DELHIVERY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 20750,
+            "strikePrice": 450.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 500,
+            "strikePrice": 12300.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ETERNAL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 24250,
+            "strikePrice": 285.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "GAIL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 31500,
+            "strikePrice": 168.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "HINDUNILVR-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3000,
+            "strikePrice": 2440.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "HINDZINC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 2450,
+            "strikePrice": 600.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "HINDZINC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 12250,
+            "strikePrice": 660.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ICICIPRULI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 9250,
+            "strikePrice": 650.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "INFY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 4000,
+            "strikePrice": 1520.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "IOC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 48750,
+            "strikePrice": 177.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "IREDA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 34500,
+            "strikePrice": 130.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "JIOFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 23500,
+            "strikePrice": 275.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "JUBLFOOD-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 12500,
+            "strikePrice": 580.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "KALYANKJIL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 11750,
+            "strikePrice": 450.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "LICI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 7000,
+            "strikePrice": 910.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "LODHA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 4500,
+            "strikePrice": 1120.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MANAPPURAM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 21000,
+            "strikePrice": 320.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MUTHOOTFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1650,
+            "strikePrice": 3700.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "NHPC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 64000,
+            "strikePrice": 79.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "OIL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 14000,
+            "strikePrice": 490.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PATANJALI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 9000,
+            "strikePrice": 550.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PAYTM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 7250,
+            "strikePrice": 1200.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PIIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 700,
+            "strikePrice": 3100.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PPLPHARMA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 26250,
+            "strikePrice": 167.5,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PREMIERENE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5750,
+            "strikePrice": 800.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "RECLTD-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 14000,
+            "strikePrice": 370.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "SAIL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 47000,
+            "strikePrice": 165.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "SUZLON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 90250,
+            "strikePrice": 49.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "SWIGGY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 13000,
+            "strikePrice": 350.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TATAELXSI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1000,
+            "strikePrice": 5100.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TRENT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1000,
+            "strikePrice": 4300.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "UNOMINDA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 4400,
+            "strikePrice": 1240.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "VBL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 11250,
+            "strikePrice": 470.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "WAAREEENER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1750,
+            "strikePrice": 3100.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ZYDUSLIFE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 9000,
+            "strikePrice": 940.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "NAUKRI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 375,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 240,
+            "strikePrice": 51000.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 56300.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 57000.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 57100.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 57400.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 90,
+            "strikePrice": 57500.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 57800.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 58100.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 62500.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 62600.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 60,
+            "strikePrice": 62700.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 62800.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 63000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 63300.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 30,
+            "strikePrice": 63400.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BANKNIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 600,
+            "strikePrice": 68000.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "AMBER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 200,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "NHPC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6400,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BANDHANBNK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 7200,
+            "strikePrice": 165.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BANDHANBNK-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 7200,
+            "strikePrice": 170.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "HUDCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 11100,
+            "strikePrice": 230.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "NBCC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 6500,
+            "strikePrice": 125.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PNB-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 16000,
+            "strikePrice": 130.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "PNB-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 16000,
+            "strikePrice": 135.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "RECLTD-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1400,
+            "strikePrice": 350.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "SBIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1500,
+            "strikePrice": 1140.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "TRENT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 500,
+            "strikePrice": 3850.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BLUESTARCO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1625,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 450,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "INDHOTEL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "MANAPPURAM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "NAUKRI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "PERSISTENT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 300,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "PGEL-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2850,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "PRESTIGE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1350,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "TATASTEEL-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 11000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "VBL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 5625,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ASIANPAINT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5000,
+            "strikePrice": 2300.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "ASIANPAINT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5000,
+            "strikePrice": 2500.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ASIANPAINT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 10000,
+            "strikePrice": 2540.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "INFY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5200,
+            "strikePrice": 1400.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "INFY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5200,
+            "strikePrice": 1480.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "INFY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5200,
+            "strikePrice": 1600.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "IOC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 48750,
+            "strikePrice": 170.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "IOC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 48750,
+            "strikePrice": 190.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "SBIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 24000,
+            "strikePrice": 1080.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "SBIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 15000,
+            "strikePrice": 1100.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "SBIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 15000,
+            "strikePrice": 1180.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "SBIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 15000,
+            "strikePrice": 1220.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TATASTEEL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 55000,
+            "strikePrice": 195.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "TATASTEEL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 44000,
+            "strikePrice": 220.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TCS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 2800,
+            "strikePrice": 2800.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "TCS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 4200,
+            "strikePrice": 2900.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TCS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5600,
+            "strikePrice": 3100.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TITAN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3500,
+            "strikePrice": 4000.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "TITAN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3500,
+            "strikePrice": 4600.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "WIPRO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 36000,
+            "strikePrice": 230.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "ABCAPITAL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6200,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ADANIENSOL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 675,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ADANIENT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 309,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ADANIGREEN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3600,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ADANIPORTS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1425,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "AUBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "AXISBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 6250,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "BAJAJFINSV-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 250,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BANDHANBNK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 7200,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BDL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1400,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "BIOCON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 5000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1875,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "CDSL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3325,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "CGPOWER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3400,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "COFORGE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "CUMMINSIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 400,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 50,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ETERNAL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 9700,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "FEDERALBNK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 25000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "GAIL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 50400,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "GLENMARK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1875,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "GMRAIRPORT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 41850,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "HINDZINC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4900,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "IDEA-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 357375,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "INDUSINDBK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1400,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "INDUSTOWER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1700,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "INOXWIND-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 10725,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "IOC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 48750,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "ITC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1600,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "KALYANKJIL-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 11750,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "KAYNES-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 600,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "KOTAKBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "LICHSGFIN-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1000,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "MCX-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 625,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "PATANJALI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3600,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "PAYTM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 725,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "PERSISTENT-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 500,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "PFC-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3900,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "PRESTIGE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2700,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "RECLTD-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1400,
+            "strikePrice": 0.0,
+            "tradeType": "SELL"
+        },
+        {
+            "contract": "RELIANCE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 500,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "TATATECH-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 1600,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "TMPV-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 800,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "TORNTPHARM-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 250,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "VOLTAS-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 375,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1125,
+            "strikePrice": 3100.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 2250,
+            "strikePrice": 3300.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 400,
+            "strikePrice": 2500.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1200,
+            "strikePrice": 2600.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 800,
+            "strikePrice": 2700.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "NIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 3315,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "NIFTY-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 4030,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "NIFTY-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 10985,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "HDFCBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2200,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "KOTAKBANK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 2000,
+            "strikePrice": 0.0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "NIFTY-29-Dec-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 13470,
+            "strikePrice": 26000.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "NIFTY-30-Mar-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1935,
+            "strikePrice": 26000.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1875,
+            "strikePrice": 3100.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BSE-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 3750,
+            "strikePrice": 3300.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 600,
+            "strikePrice": 2500.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1800,
+            "strikePrice": 2600.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "MAZDOCK-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 1200,
+            "strikePrice": 2700.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TATAELXSI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 100,
+            "strikePrice": 5700.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TATAELXSI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 300,
+            "strikePrice": 6000.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "TATAELXSI-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 200,
+            "strikePrice": 6300.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "AMBER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 200,
+            "strikePrice": 6200.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "AMBER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 300,
+            "strikePrice": 6500.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "AMBER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 400,
+            "strikePrice": 6700.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "AMBER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 100,
+            "strikePrice": 6800.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "AMBER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 600,
+            "strikePrice": 7000.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "AMBER-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 200,
+            "strikePrice": 7300.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BAJAJ-AUTO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 150,
+            "strikePrice": 8300.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BAJAJ-AUTO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 225,
+            "strikePrice": 8700.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BAJAJ-AUTO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 75,
+            "strikePrice": 9100.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "BAJAJ-AUTO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 150,
+            "strikePrice": 10300.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BAJAJ-AUTO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 450,
+            "strikePrice": 10500.0,
+            "tradeType": "SELL",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "BAJAJ-AUTO-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 300,
+            "strikePrice": 10700.0,
+            "tradeType": "BUY",
+            "optionType": "CALL"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 200,
+            "strikePrice": 9500.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 300,
+            "strikePrice": 10100.0,
+            "tradeType": "SELL",
+            "optionType": "PUT"
+        },
+        {
+            "contract": "DIXON-24-Feb-2026",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 100,
+            "strikePrice": 10700.0,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "position": [
+        {
+            "contract": "ASHOKLEY-24FEB26",
+            "exchange": "NFO",
+            "product": "FUTURE",
+            "qty": 5000,
+            "strikePrice": 0,
+            "tradeType": "BUY"
+        },
+        {
+            "contract": "ASHOKLEY-24FEB26",
+            "exchange": "NFO",
+            "product": "OPTION",
+            "qty": 5000,
+            "strikePrice": 207.5,
+            "tradeType": "BUY",
+            "optionType": "PUT"
+        }
+    ]
+}
